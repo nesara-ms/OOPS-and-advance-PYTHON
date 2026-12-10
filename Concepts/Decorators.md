@@ -1,5 +1,5 @@
 
-# 🎀 Python Decorators – Simple Explanation
+#  Python Decorators – Simple Explanation
 
 A **decorator** in Python is a special function that adds extra features to another function **without modifying its original code**.
 
@@ -32,7 +32,7 @@ def my_decorator(func):
 
 ---
 
-## 🎁 Applying the Decorator
+##  Applying the Decorator
 
 ```python
 @my_decorator
@@ -77,3 +77,4 @@ divide(10, 0)
 - `@decorator_name` is just shorthand  
 - Used heavily in Flask, Django, and API development  
 - Useful for adding repeated logic cleanly  
+

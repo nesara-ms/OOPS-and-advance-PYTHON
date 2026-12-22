@@ -42,6 +42,7 @@ The focus here is on understanding Object-Oriented Programming (OOP) and explori
 
 ## 🔗 Previous Repository
 - [Python-Basics](https://github.com/nesara-ms/Python-Basics)
+- [Python-Practice](https://github.com/nesara-ms/Python-practice)
 
 ## 📈 Progress
 This repository is continuously updated as I explore new concepts, practice coding, and improve my Python programming skills.
